@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Randall Whitlock, technical support engineer</title>
+<meta name="claude:search" content="A technical support engineer's portfolio. Visitors open four support tickets and see what was checked, the evidence, the cause, the reply to the customer and the note to engineering. One has a database query to switch and compare. Bright yellow, blue and lilac color blocks, with work history and tools below.">
+<meta name="description" content="Technical support engineer in Clearwater, FL, with a software engineering background. Four tickets worked from the customer's message to the fix.">
+<meta property="og:type" content="website"><meta property="og:url" content="https://randallawhitlock.github.io/support/"><meta property="og:title" content="Randall Whitlock, technical support engineer"><meta property="og:description" content="Four support tickets, worked from the customer's message to the fix."><meta property="og:image" content="https://randallawhitlock.github.io/preview.jpg">
+<style>
+@font-face{font-family:Funnel;src:url(assets/2a41c63ea6.woff2) format("woff2");font-weight:300 800}
+@font-face{font-family:Atkinson;src:url(assets/04327e57a2.woff2) format("woff2");font-weight:200 800}
+:root{color-scheme:light;--ink:#15172b;--soft:#51546b;--line:#d9dbe6;--blue:#2a3ce0;--sun:#ffca2c;--lilac:#cfc3ff;--sky:#d3eaff;--mint:#a8e6cb}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:1.06rem/1.6 Atkinson,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Funnel,system-ui,sans-serif;line-height:1.08;margin:0 0 .5em;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2.4rem,5vw,4rem)}h2{font-size:clamp(1.9rem,3.6vw,2.9rem)}h3{font-size:1.25rem;letter-spacing:0}
+p{margin:0 0 1em;max-width:66ch}a{color:var(--blue);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(20px,4vw)}
+.btn{display:inline-block;font-weight:700;border:2px solid var(--ink);border-radius:99px;padding:10px 20px;color:var(--ink);text-decoration:none}
+.btn.on{background:var(--ink);color:#fff}.btn:hover{text-decoration:underline}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+pre{margin:0;background:var(--ink);color:#eceefc;padding:16px;border-radius:10px;overflow-x:auto;font-size:.86rem;line-height:1.55}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2px 24px;padding-block:8px}
+header strong{font:750 1.2rem Funnel,sans-serif}
+header nav{display:flex;flex-wrap:wrap;gap:0 18px}
+header nav a{color:var(--ink);text-decoration:none;padding:10px 0}header nav a:hover{text-decoration:underline}
+.hero{background:var(--sun)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:56px;align-items:end;padding-top:60px}
+.hero .copy{padding-bottom:60px}.hero p{font-size:1.18rem;max-width:58ch}
+.hero img{display:block;width:100%;height:auto;aspect-ratio:1/1.12;object-fit:cover;border-radius:170px 170px 0 0;background:var(--blue)}
+@media(max-width:760px){header nav a{padding:8px 0}.hero .wrap{grid-template-columns:minmax(0,1fr);gap:0;padding-top:40px}.hero .copy{padding-bottom:32px}.hero img{max-width:240px}}
+</style>
+<header><div class="wrap"><strong>Randall Whitlock</strong><nav aria-label="Main"><a href="#tickets">Tickets</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="copy">
+<h1>Technical support engineer with a software background</h1>
+<p>I'm Randall Whitlock, and I live in Clearwater, Florida. I did technical support for clients at Gravity's Edge Technology. Before that I built and fixed software at KnowBe4 and Everyday Health.</p>
+<p>So when a customer tells me something's broken, I can check the browser, the API, the code and the database, and then explain what happened without the jargon.</p>
+<div class="row"><a class="btn on" href="#tickets">See how I work a ticket</a><a class="btn" href="Randall_Whitlock_Technical_Support_Resume.pdf">Open my resume</a></div>
+</div><img src="assets/e24401406f.webp" width="400" height="448" alt="Randall Whitlock"></div></section>
+
+<style>
+#tickets{padding-block:64px}
+.desk{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);border:2px solid var(--ink);border-radius:18px;overflow:hidden;margin-top:28px}
+.list{background:var(--lilac);border-right:2px solid var(--ink)}
+.list button{display:block;width:100%;text-align:left;font:inherit;line-height:1.35;color:var(--ink);background:none;border:0;border-bottom:2px solid var(--ink);padding:18px 20px;cursor:pointer}
+.list button b{display:block}.list button span{font-size:.92rem}
+.list button:hover b{text-decoration:underline}
+.list button[aria-pressed=true]{background:var(--ink);color:#fff}
+.list button:focus-visible{outline-offset:-5px}
+.open{padding:30px}
+.open h3{font-size:1.7rem;letter-spacing:-.01em}.open h4{font:700 1.1rem Funnel,sans-serif;margin:26px 0 8px}
+.say{background:var(--sky);border-radius:4px 16px 16px 16px;padding:16px 18px;max-width:60ch}
+.open ol{margin:0;padding-left:1.3em;max-width:66ch}.open li+li{margin-top:.4em}
+.told{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.told div{border-radius:14px;padding:20px 22px;background:var(--mint)}.told div+div{background:var(--ink);color:#fff}
+.told h4{margin-top:0}.told p:last-child{margin:0}
+.src{font-size:.94rem;color:var(--soft);margin:22px 0 0}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.pick button{font:inherit;font-weight:700;min-height:44px;padding:6px 16px;border:2px solid var(--ink);border-radius:99px;background:#fff;color:var(--ink);cursor:pointer}
+.pick button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+table{border-collapse:collapse;width:100%;max-width:560px;font-size:.96rem}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.desk{grid-template-columns:minmax(0,1fr)}.list{border-right:0}.told{grid-template-columns:minmax(0,1fr)}.open{padding:22px 18px}}
+</style>
+<section id="tickets"><div class="wrap">
+<h2>Four tickets, start to finish</h2>
+<p>Two are bugs I fixed at work. Two are samples made for this page. Each one ends with the same problem explained twice: once for the customer, and once for engineering.</p>
+<div class="desk"><div class="list" id="list" role="group" aria-label="Choose a ticket"></div><div class="open" id="open" aria-live="polite"></div></div>
+</div></section>
+
+<style>
+#work{background:var(--blue);color:#fff;padding-block:64px}
+#work :focus-visible{outline-color:#fff}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 56px;margin-top:32px}
+.facts h3{font-size:1.5rem}.facts p{margin:0}
+.bar{display:grid;grid-template-columns:4.5em minmax(0,1fr);gap:10px;align-items:center;margin-top:12px}
+.bar i{display:block;font-style:normal;font-weight:700;color:var(--ink);background:var(--sun);border-radius:6px;padding:7px 12px;white-space:nowrap}
+#work a{color:#fff}
+@media(max-width:760px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work"><div class="wrap">
+<h2>Work that carries over to support</h2>
+<div class="facts">
+<div><h3>Hundreds of bugs, many customer setups</h3><p>Every customer on KnowBe4's compliance product had their own setup, so something that worked for one could break for another. I'd reproduce the problem, find out whether it was the data, the settings, the frontend or the backend, then fix the cause and add a test. I also watched Datadog to catch failures before customers reported them.</p></div>
+<div><h3>A tool that ended the wait</h3><p>KnowBe4's course designers needed an engineer for every course they published. I built a course builder they could use on their own.</p><div class="bar"><span>Before</span><i style="width:100%">A week or longer</i></div><div class="bar"><span>After</span><i style="width:max(30%,7em)">1–2 days</i></div></div>
+<div><h3>Documentation people could use</h3><p>At Everyday Health I wrote the project docs, so new developers had somewhere to look before they had to track one of us down. I also ran a training so the team could debug frontend problems on their own.</p></div>
+<div><h3>Passing an outside accessibility audit</h3><p>The compliance product was failing accessibility. I led the work that got it through an outside WCAG 2.1 AA audit, testing by hand with a keyboard and a screen reader.</p></div>
+</div>
+<p style="margin:40px 0 0">The full engineering case studies are on <a href="https://randallawhitlock.github.io/">my software portfolio</a>.</p>
+</div></section>
+
+<style>
+#experience{padding-block:64px}
+.two{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:56px}
+.jobs{list-style:none;margin:0;padding:0}.jobs li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+dl{margin:0}dt{font-weight:700}dd{margin:0 0 16px}
+footer{background:var(--lilac);padding-block:56px}footer a:not(.btn){font-size:1.2rem;font-weight:700;color:var(--ink);overflow-wrap:anywhere}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr);gap:36px}}@media(max-width:480px){.jobs li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section id="experience"><div class="wrap two"><div><h2>Experience</h2><ul class="jobs">
+<li><span>2023 to now</span><span><b>Contract Software Engineer</b>, DataAnnotation and Outlier. Running and debugging code that AI writes, then writing up what failed and why.</span></li>
+<li><span>2023 to 2025</span><span><b>Technical Support Specialist</b>, Gravity's Edge Technology. Diagnosing clients' software and system problems by phone and ticket, and explaining fixes in plain steps.</span></li>
+<li><span>2022</span><span><b>Lead Frontend Software Engineer</b>, Everyday Health Group.</span></li>
+<li><span>2019 to 2022</span><span><b>Freelance Software Engineer</b>, Raw Potential LLC. Websites and online stores for small businesses.</span></li>
+<li><span>2019 to 2021</span><span><b>Software Engineer</b>, KnowBe4. Bugs, reports and database migrations on the compliance product.</span></li>
+<li><span>2018 to 2019</span><span><b>eLearning Integration Engineer</b>, KnowBe4. SCORM courses and the course builder.</span></li>
+</ul></div><div><h2>Tools</h2><dl>
+<dt>Finding the problem</dt><dd>Browser developer tools, REST APIs, JSON, SQL (MySQL), Datadog</dd>
+<dt>Reading and fixing code</dt><dd>JavaScript, TypeScript, Vue, React, Node.js, Python, PHP</dd>
+<dt>Tracking and testing</dt><dd>Jira, Git, Playwright, CI/CD</dd>
+<dt>Learning systems</dt><dd>SCORM, HTML5 courseware, localization, WCAG accessibility</dd></dl></div></div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2>
+<p>Email's the easiest way to reach me.</p><p><a href="mailto:randallawhitlock@gmail.com">randallawhitlock@gmail.com</a></p>
+<div class="row"><a class="btn on" href="Randall_Whitlock_Technical_Support_Resume.pdf">Open my resume</a><a class="btn" href="https://linkedin.com/in/randallwhitlock">LinkedIn</a><a class="btn" href="https://github.com/randallawhitlock">GitHub</a></div></div></footer>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+const tickets=[
+{t:'Completed trainings are missing',k:'Database, from KnowBe4',
+ say:"Our people finished their training, but half of them aren't in the audit report. The auditor's asking for it.",
+ did:["Looked for the records in the database. They were there, marked complete, so nothing had been lost.","Compared a record that showed up with one that didn't. The missing ones had nothing in a new column called is_archived.","Tied that column to a recent database migration. It was added without a value for the older records."],
+ sql:true,
+ cause:"The report only asked for records where is_archived was 0. An empty value (NULL) isn't 0, so every older record was skipped.",
+ cust:"Your training records are safe. An update on our side hid the older ones from the report. We've fixed it, so please run the report again and you'll see everyone.",
+ eng:"The is_archived migration left existing rows NULL, and the report filters on is_archived = 0. Backfill the rows, set a default in the migration, fix the write path, and add an integration test with an older record.",
+ src:"This is a real bug I fixed. The messages, names and table are recreated for this page."},
+{t:'The integration stopped working today',k:'API, sample ticket',
+ say:"Our app can't create users anymore. It worked yesterday and we didn't change any code.",
+ did:["Asked for one failed request with the time and the response, and had them hide all but the last four characters of the key.","Read the status code. A 401 means the API doesn't accept who's calling. A permissions problem would normally be a 403.","Compared the key's last four characters with the active key on the account. They didn't match."],
+ code:'POST /v1/users\nAuthorization: Bearer ••••••••7Q2F\n\n401 Unauthorized\n{ "error": "invalid_api_key" }\n\nActive key on the account ends in: M81C\nPrevious key ending in 7Q2F: revoked yesterday, 4:52 PM',
+ cause:"Someone on their team replaced the API key yesterday, but their live app was still sending the old one.",
+ cust:"Your API key was replaced yesterday at 4:52 PM, and your app's still using the old one. Put the new key, ending in M81C, in your app's settings and restart it. Then try creating one user, and tell me if it goes through.",
+ eng:"No bug here. Suggestion: warn admins before they revoke a key that's been used in the last 24 hours, and say \"revoked key\" in the 401 instead of \"invalid_api_key\".",
+ src:"Sample ticket. The company, keys and API are made up."},
+{t:'Finished courses show as incomplete',k:'SCORM, sample ticket',
+ say:"Learners get to the end of the course, but our LMS still says Incomplete. It doesn't happen to everyone.",
+ did:["Took the course with the browser console open and logged each call it made to the learning system.","Finished it twice: once using the Exit button, and once by closing the window. Only the second one stayed incomplete.","Checked the order of the calls. The course set the status, but it didn't save until Exit was clicked."],
+ code:'LMSInitialize("")                                      "true"\nLMSSetValue("cmi.core.lesson_status", "completed")     "true"\n\n-- learner closes the window here --\n\nLMSCommit("")     never called\nLMSFinish("")     never called',
+ cause:"The course only saved when someone clicked Exit. Anyone who closed the window at the last page could lose their completion.",
+ cust:"The course was only saving when people clicked Exit, so anyone who closed the window could show as Incomplete. We're fixing that. Until the new version's ready, please ask learners to click Exit when they finish.",
+ eng:"Call LMSCommit right after lesson_status is set to completed, and LMSFinish when the course closes. To reproduce: reach the last page, then close the window without clicking Exit.",
+ src:"Sample ticket, based on how SCORM 1.2 works."},
+{t:'The date is wrong on the page',k:'Time zones, from Everyday Health',
+ say:"The date changes right after the page loads. Which one's right?",
+ did:["Compared the page the server sent with what the browser showed a moment later. The dates were different.","Checked the time zone on each side. The server was using one and the visitor's browser was using another."],
+ code:'Saved time            2022-06-02T02:30:00Z\n\nServer (UTC)          June 2, 2022\nBrowser (Eastern)     June 1, 2022',
+ cause:"The server and the browser each formatted the date in their own time zone. When they disagreed, the page broke as the browser took over.",
+ cust:"The second date is the right one for where you are. Our page was briefly showing the date in a different time zone. That's fixed now, so you'll only see your local date.",
+ eng:"Server and client format dates in different zones, which causes a hydration mismatch. Pin the server's time zone, format local time in the browser, move both into one shared date utility, and cover it with unit tests.",
+ src:"This is a real bug I fixed. The messages and dates are recreated for this page."}];
+const rows=[['Ana','0'],['Ben','0'],['Chris','NULL'],['Dee','NULL'],['Eli','0'],['Fay','NULL']];
+const query=fixed=>{
+ $('q').textContent='SELECT name, status\nFROM training_records\nWHERE status = \'completed\'\n  AND '+(fixed?'(is_archived = 0 OR is_archived IS NULL);':'is_archived = 0;');
+ const r=rows.filter(x=>fixed||x[1]==='0');
+ $('rows').innerHTML='<tr><th>Name</th><th>Status</th><th>is_archived</th></tr>'+r.map(x=>`<tr><td>${x[0]}</td><td>completed</td><td>${x[1]}</td></tr>`).join('');
+ $('n').textContent=`${r.length} of 6 completed trainings found.`;
+ $('q1').setAttribute('aria-pressed',!fixed);$('q2').setAttribute('aria-pressed',fixed)};
+const show=i=>{const x=tickets[i];
+ $('open').innerHTML=`<h3>${x.t}</h3><p class="say">${esc(x.say)}</p><h4>What I checked</h4><ol>${x.did.map(d=>`<li>${esc(d)}</li>`).join('')}</ol><h4>What it showed</h4>`+
+ (x.sql?`<div class="pick"><button id="q1">The report's query</button><button id="q2">Include empty values</button></div><pre id="q"></pre><p id="n" style="font-weight:700;margin:12px 0 4px"></p><table id="rows"></table>`:`<pre>${esc(x.code)}</pre>`)+
+ `<h4>The cause</h4><p>${esc(x.cause)}</p><div class="told"><div><h4>What I'd tell the customer</h4><p>${esc(x.cust)}</p></div><div><h4>What I'd tell engineering</h4><p>${esc(x.eng)}</p></div></div><p class="src">${esc(x.src)}</p>`;
+ [...$('list').children].forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ if(x.sql){$('q1').onclick=()=>query(false);$('q2').onclick=()=>query(true);query(false)}};
+$('list').innerHTML=tickets.map(x=>`<button type="button"><b>${x.t}</b><span>${x.k}</span></button>`).join('');
+[...$('list').children].forEach((b,i)=>b.onclick=()=>show(i));
+show(0);
+}
+</script>
+</body>
+</html>
