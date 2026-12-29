@@ -135,7 +135,7 @@ const tickets=[
  cause:"The report only asked for records where is_archived was 0. An empty value (NULL) isn't 0, so every older record was skipped.",
  cust:"Your training records are safe. An update on our side hid the older ones from the report. We've fixed it, so please run the report again and you'll see everyone.",
  eng:"The is_archived migration left existing rows NULL, and the report filters on is_archived = 0. Backfill the rows, set a default in the migration, fix the write path, and add an integration test with an older record.",
- src:"This is a real bug I fixed. The messages, names and table are recreated for this page."},
+ src:"This is a real bug I traced and fixed. I worked with one of our senior database engineers to repair the records safely. The messages, names and table are recreated for this page."},
 {t:'The integration stopped working today',k:'API, sample ticket',
  say:"Our app can't create users anymore. It worked yesterday and we didn't change any code.",
  did:["Asked for one failed request with the time and the response, and had them hide all but the last four characters of the key.","Read the status code. A 401 means the API doesn't accept who's calling. A permissions problem would normally be a 403.","Compared the key's last four characters with the active key on the account. They didn't match."],
